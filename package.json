@@ -4,7 +4,7 @@
   "scripts": {
     "prepare": "git config --local core.hooksPath .githooks/",
     "docusaurus": "docusaurus",
-    "start": "docusaurus start",
+    "start": "cross-env DOCUSAURUS_BROWSER=none docusaurus start",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
@@ -51,6 +51,7 @@
   "devDependencies": {
     "@docusaurus/eslint-plugin": "^3.8.1",
     "@docusaurus/module-type-aliases": "3.8.1",
+    "cross-env": "^10.1.0",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-json": "^5.0.0",
