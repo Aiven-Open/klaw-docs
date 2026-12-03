@@ -15,7 +15,7 @@ We're using [Docusaurus](https://docusaurus.io/docs) to build our documentation,
 
 - [node](https://nodejs.org/en/) needs to be installed.
   -> please check [nvmrc](.nvmrc) or the `engines` definition in [package.json](package.json) for version.
-- We use [pnpm](https://pnpm.io/) (version 8) as a package manager. Read their official documentation [how to
+- We use [pnpm](https://pnpm.io/) (version 12) as a package manager. Read their official documentation [how to
   install](https://pnpm.io/installation) pnpm.
 
 This is the setup you need every time. You can find the different ways how to run the local development process below.
