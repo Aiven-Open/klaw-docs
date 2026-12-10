@@ -3220,9 +3220,9 @@ packages:
     resolution: {integrity: sha512-gJzzk+PQNznz8ysRrC0aOkBNVRBDtE1n53IqyqEf3PXrYwomFs5q4pGMizBMJF+ykh03insJ27hB8gSrD2Hn8A==}
     engines: {node: '>= 4'}
 
-  image-size@2.0.2:
-    resolution: {integrity: sha512-IRqXKlaXwgSMAMtpNzZa1ZAe8m+Sa1770Dhk8VkSsP9LS+iHD62Zd8FQKs8fbPiagBE7BzoFX23cxFnwshpV6w==}
-    engines: {node: '>=16.x'}
+  image-size@2.3.0:
+    resolution: {integrity: sha512-OirTT5/ya5cES3zMK1MHMIZMI+ibRSbLLoggn6dKJxdGI257GjXjmTz2+a5DzCSXrItGJuJb9H4pWYVMtUQ5JQ==}
+    engines: {node: '>=22'}
     hasBin: true
 
   import-fresh@3.3.0:
@@ -7197,7 +7197,7 @@ snapshots:
       estree-util-value-to-estree: 3.0.1
       file-loader: 6.2.0(webpack@5.96.1)
       fs-extra: 11.2.0
-      image-size: 2.0.2
+      image-size: 2.3.0
       mdast-util-mdx: 3.0.0(supports-color@8.1.1)
       mdast-util-to-string: 4.0.0
       react: 18.3.1
@@ -10335,7 +10335,7 @@ snapshots:
 
   ignore@7.0.4: {}
 
-  image-size@2.0.2: {}
+  image-size@2.3.0: {}
 
   import-fresh@3.3.0:
     dependencies:
