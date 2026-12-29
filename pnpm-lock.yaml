@@ -52,8 +52,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(jiti@1.21.0)(supports-color@8.1.1)
       eslint-config-prettier:
-        specifier: ^10.1.8
-        version: 10.1.8(eslint@10.17.0(jiti@1.21.0)(supports-color@8.1.1))
+        specifier: ^10.2.0
+        version: 10.2.0(eslint@10.17.0(jiti@1.21.0)(supports-color@8.1.1))
       eslint-plugin-json:
         specifier: ^5.0.0
         version: 5.0.0
@@ -3138,8 +3138,8 @@ packages:
     engines: {node: '>=6.0'}
     hasBin: true
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -10985,7 +10985,7 @@ snapshots:
     optionalDependencies:
       source-map: 0.6.1
 
-  eslint-config-prettier@10.1.8(eslint@10.17.0(jiti@1.21.0)(supports-color@8.1.1)):
+  eslint-config-prettier@10.2.0(eslint@10.17.0(jiti@1.21.0)(supports-color@8.1.1)):
     dependencies:
       eslint: 10.17.0(jiti@1.21.0)(supports-color@8.1.1)
 
