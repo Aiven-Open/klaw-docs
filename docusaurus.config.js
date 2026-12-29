@@ -28,7 +28,12 @@ const config = {
   projectName: "klaw", // Usually your repo name.
 
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
+
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: "warn",
+    },
+  },
 
   clientModules: [
     require.resolve("./snowplow.js"),
